@@ -16,4 +16,9 @@
 | Phiên bản phát hành (không bắt buộc) | `v0.5.0` giữa kỳ, `v1.0.0` cuối kỳ |
 
 ## Quyết định của nhóm
-Ghi thêm quyết định phân tích và lý do ở đây.
+| Quyết định | Căn cứ |
+|---|---|
+| Dùng 397 bản ghi làm phân tích chính | Dùng đủ 400 để kiểm tra độ nhạy với quy tắc tuổi và BMI |
+| Giữ ăn sáng trong logistic | Đây là biến chính của PECO |
+| Dùng logistic thường và Firth | Báo OR, độ bất định và độ nhạy khi chỉ có 41 ca |
+| Giữ kết quả tổng hợp trên Git | Các tệp cấp cá thể được tái tạo cục bộ |

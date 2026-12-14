@@ -7,35 +7,33 @@
 | Chuẩn đầu ra | CLO7 |
 | Hạn | Phần A: M2; phần B: M4 |
 
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
-
 ## Phần A. Sàng lọc
 
 **Có dữ liệu về người không** (loại dữ liệu)
 
-[ĐIỀN M2: có dữ liệu về người không]
+Có, dùng lại dữ liệu khảo sát sinh viên đã công bố ở dạng mã bản ghi.
 
 **Quyền sử dụng và chấp thuận** (giấy phép, hội đồng đạo đức, chấp thuận tham gia)
 
-[ĐIỀN M2: quyền sử dụng và chấp thuận]
+[Bài gốc](https://doi.org/10.1371/journal.pone.0289123) báo cáo đồng thuận bằng văn bản và phê duyệt của hội đồng đạo đức số 227/DHYD-HDDD. N28 phân tích thứ cấp tệp dữ liệu mở, không tuyển người mới trong phân tích này.
 
 **Nguy cơ định danh** (biến có thể tái định danh và cách xử lý)
 
-[ĐIỀN M2: nguy cơ định danh]
+Tổ hợp tuổi, BMI, thông tin sức khỏe và mã có thể tạo nhóm rất nhỏ. Không lưu dữ liệu cá thể hoặc danh sách bản ghi bị loại trong kho công khai.
 
 ## Phần B. Đánh giá đầy đủ
 
 **Riêng tư và bảo mật** (biện pháp đã thực hiện theo quy định áp dụng)
 
-[ĐIỀN M4: riêng tư và bảo mật]
+Tải dữ liệu từ nguồn chính thức về máy chạy. Git chỉ theo dõi notebook, tài liệu, số đếm và kết quả tổng hợp. Tránh đăng thông tin đăng nhập và không ghép nguồn để tìm danh tính.
 
 **Công bằng và sai lệch** (kết quả theo phân nhóm, giới hạn cỡ mẫu phân nhóm)
 
-[ĐIỀN M4: công bằng và sai lệch]
+Mẫu một trường không đại diện cho toàn bộ sinh viên. Biến ăn sáng tự khai và 41 ca FGID hạn chế so sánh nhóm nhỏ. Báo kết quả với đủ 400 bản ghi để kiểm tra độ nhạy với ngưỡng xử lý.
 
 **An toàn khi triển khai** (vai trò hỗ trợ, giám sát của người chuyên môn)
 
-[ĐIỀN M4: an toàn khi triển khai]
+Không áp dụng — kết quả dùng cho học phần và nghiên cứu thăm dò, không dùng để sàng lọc hoặc ra quyết định lâm sàng.
 
 ## Tiêu chí đạt
 

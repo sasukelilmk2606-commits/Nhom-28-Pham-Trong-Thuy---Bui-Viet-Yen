@@ -7,57 +7,55 @@
 | Chuẩn đầu ra | CLO2 |
 | Hạn | M2 (tuần 8) |
 
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
-
 ## Danh mục và nguồn gốc
 
 **Danh mục dữ liệu** (tệp, định dạng, dung lượng, số bản ghi, số biến)
 
-[ĐIỀN M2: danh mục dữ liệu]
+S1 Data XLSX, 400 × 91. Hai bảng CSV sinh tại máy chạy gồm 400 × 25 và 397 × 25. Manifest và từ điển có trong `data/`.
 
 **Nguồn gốc** (nơi thu thập, thời gian, cách lấy)
 
-[ĐIỀN M2: nguồn gốc]
+[Bài báo PLOS ONE](https://doi.org/10.1371/journal.pone.0289123) và [S1 Data](https://doi.org/10.1371/journal.pone.0289123.s002). Nguồn ghi nhận 419 người được mời và 400 người hoàn tất bảng hỏi, cung cấp mẫu xét nghiệm.
 
 **Giấy phép và quyền phân phối lại** (giấy phép, DUA; khai cả trong data/manifest.yml)
 
-[ĐIỀN M2: giấy phép và quyền phân phối lại]
+Nguồn mở theo CC BY 4.0, cần ghi công và nêu thay đổi. Kho công khai liên kết tới tệp nguồn và cung cấp mã tái lập, chỉ lưu kết quả tổng hợp.
 
 **Tình trạng ẩn danh** (đã loại định danh nào, ai xác nhận)
 
-[ĐIỀN M2: tình trạng ẩn danh]
+Tệp nguồn dùng mã bản ghi. Mã và các tổ hợp đặc điểm hiếm vẫn có thể tiết lộ thông tin nếu ghép nguồn, nên không đưa bản ghi cá thể lên kho.
 
 ## FAIR
 
 **Findable** (định danh, DOI, mô tả)
 
-[ĐIỀN M2: findable]
+DOI nghiên cứu và dữ liệu bổ sung có trong [manifest](../data/manifest.yml) và [tệp nguồn](https://doi.org/10.1371/journal.pone.0289123.s002).
 
 **Accessible** (cách truy cập, điều kiện)
 
-[ĐIỀN M2: accessible]
+Chạy `python run.py data` hoặc dùng đường dẫn S1 Data trong manifest để tải về thư mục cục bộ.
 
 **Interoperable** (định dạng mở, đơn vị, từ điển biến)
 
-[ĐIỀN M2: interoperable]
+Đầu vào XLSX, đầu ra CSV UTF-8, từ điển có tên cột, đơn vị và cách mã hóa.
 
 **Reusable** (siêu dữ liệu, điều kiện tái sử dụng)
 
-[ĐIỀN M2: reusable]
+Ba notebook chạy theo thứ tự. Giấy phép và xuất xứ ghi ở manifest. Đầu ra tổng hợp và sổ tuyên bố dẫn đến bằng chứng.
 
 ## Chất lượng
 
 **Dữ liệu thiếu** (tỷ lệ theo biến, cơ chế MCAR, MAR, MNAR và căn cứ)
 
-[ĐIỀN M2: dữ liệu thiếu]
+Phân biệt ô khuyết do câu hỏi không áp dụng với thiếu thực. Một mục PHQ-9 được suy ra là 0 từ tổng đã ghi và tám mục còn lại đều bằng 0.
 
 **Ngoại lai và lỗi thiết bị** (cách phát hiện và quyết định xử lý)
 
-[ĐIỀN M2: ngoại lai và lỗi thiết bị]
+Ba bản ghi vượt ngưỡng phân tích gồm một tuổi trên 22 và hai BMI trên 36,85. Chưa xác định đó là lỗi đo. Thử lại với đủ 400 bản ghi.
 
 **Nhật ký làm sạch** (mỗi quy tắc, số bản ghi bị ảnh hưởng)
 
-[ĐIỀN M3: nhật ký làm sạch]
+Xem [nhật ký tổng hợp](../reports/tables/t00_cleaning_log.csv) và notebook 01. Chuẩn hóa mã, xử lý cột thừa hoặc trùng, kiểm tra BMI và tổng thang điểm. Mẫu chính giữ hai bản ghi trùng mã có thông tin khác nhau và kiểm tra độ nhạy khi loại cả hai.
 
 ## Tiêu chí đạt
 

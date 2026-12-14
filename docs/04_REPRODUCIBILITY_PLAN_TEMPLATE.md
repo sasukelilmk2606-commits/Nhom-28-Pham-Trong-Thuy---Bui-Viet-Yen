@@ -7,35 +7,33 @@
 | Chuẩn đầu ra | CLO6 |
 | Hạn | Kế hoạch M2; cập nhật M3 |
 
-Thay mỗi `[ĐIỀN ...]` bằng nội dung. Mục không áp dụng ghi `Không áp dụng — <lý do>`.
-
 ## Quản lý
 
 **Quy ước nhánh và commit** (theo CONTRIBUTING hoặc quy ước riêng)
 
-[ĐIỀN M2: quy ước nhánh và commit]
+Bản nộp nằm trên main. Mỗi cập nhật có thông điệp commit mô tả nội dung. Dữ liệu cá thể được tái tạo cục bộ và không đưa vào Git.
 
 **Môi trường** (phiên bản Python, tệp khoá phiên bản)
 
-[ĐIỀN M2: môi trường]
+Python từ 3.12. Dùng `requirements.txt` và môi trường `.venv` do `run.py setup` tạo.
 
 **Từ điển dữ liệu** (vị trí và người cập nhật; xem data/data_dictionary.csv)
 
-[ĐIỀN M2: từ điển dữ liệu]
+Đối chiếu tên tệp, tên cột, mã hóa và đơn vị ở [từ điển](../data/data_dictionary.csv) và [manifest](../data/manifest.yml).
 
 ## Thực thi
 
 **Trình tự chạy** (lệnh và notebook theo thứ tự)
 
-[ĐIỀN M2: trình tự chạy]
+`python run.py setup` → `python run.py data` → `python run.py analysis` → `python run.py summary` → `python run.py check M4`.
 
 **Hạt giống ngẫu nhiên** (mặc định 42)
 
-[ĐIỀN M2: hạt giống ngẫu nhiên]
+Notebook đặt SEED = 42 ở phần đầu. Các kết quả chính ở đây đến từ phép đếm, kiểm định và tối ưu xác định.
 
 **Kết quả chạy lại trên máy sạch** (ai chạy, ngày, kết quả, khác biệt)
 
-[ĐIỀN M3: kết quả chạy lại trên máy sạch]
+Quy trình N28 đã chạy lại cục bộ và cho 397 bản ghi, 41 ca FGID, Pearson p = 0,204 và OR hiệu chỉnh 1,09. Kết quả CI trên GitHub cần được kiểm tra sau khi cập nhật.
 
 ## Tiêu chí đạt
 

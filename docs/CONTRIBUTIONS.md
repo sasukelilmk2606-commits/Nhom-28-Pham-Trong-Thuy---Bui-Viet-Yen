@@ -1,9 +1,8 @@
 # Bản kê đóng góp
 
-> Ví dụ đã điền: [CONTRIBUTIONS.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/CONTRIBUTIONS.md)
-
-| Mã thành viên | Công việc | Issue, PR | Ước tính tỷ lệ |
+| Mã thành viên | Vai trò ghi nhận trong sổ tuyên bố | Issue hoặc PR | Tỷ lệ |
 |---|---|---|---|
-| [ĐIỀN M4: mã] | [ĐIỀN M4: công việc] | [ĐIỀN M4: liên kết] | [ĐIỀN M4: tỷ lệ] |
+| TV1 | Tác giả C01–C05, rà soát C06–C07 theo bản sổ tuyên bố nhóm cung cấp | Chưa có liên kết được xác nhận | Nhóm xác nhận |
+| TV2 | Tác giả C06–C07, rà soát C01–C05 theo bản sổ tuyên bố nhóm cung cấp | Chưa có liên kết được xác nhận | Nhóm xác nhận |
 
-Đánh giá đồng đẳng nộp riêng cho giảng viên, không đưa vào repo.
+Vai trò trên chỉ mô tả phần có ghi trong sổ tuyên bố. Công việc còn lại và tỷ lệ đóng góp cần hai thành viên xác nhận. Đánh giá đồng đẳng nộp riêng.
