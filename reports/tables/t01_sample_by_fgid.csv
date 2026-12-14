@@ -1,0 +1,13 @@
+variable,label,no_fgid,fgid,test,p,min_expected
+Gender,Nữ,133 (37.4%),18 (43.9%),Chi-square,0.413817032044701,15.594458438287154
+BF,Không ăn sáng hằng ngày,154 (43.3%),22 (53.7%),Chi-square,0.20429933970606637,18.17632241813602
+Sleep_timing,Ngủ sau nửa đêm,190 (53.4%),31 (75.6%),Chi-square,0.0066395285967938925,18.17632241813602
+PoorSleep,Chất lượng ngủ kém,74 (20.8%),13 (31.7%),Chi-square,0.10943013005976128,8.984886649874056
+NoExtra,Không hoạt động ngoại khóa,74 (20.8%),13 (31.7%),Chi-square,0.10943013005976128,8.984886649874056
+Hp_History,Tiền sử H. pylori,23 (6.5%),5 (12.2%),Fisher,0.19146097295760386,2.8916876574307304
+GAD,Lo âu (GAD),20 (5.6%),7 (17.1%),Fisher,0.013796487331118636,2.788413098236776
+MDD,Trầm cảm (MDD),27 (7.6%),14 (34.1%),Fisher,8.526352049582604e-06,4.234256926952141
+Smoke,Hút thuốc,3 (0.8%),0 (0.0%),Fisher,1.0,0.30982367758186397
+Drinking,Uống rượu bia,3 (0.8%),0 (0.0%),Fisher,1.0,0.30982367758186397
+Age,"Tuổi, trung vị",19.0,19.0,Mann–Whitney,0.9943778345816845,
+BMI,"BMI, trung vị",21.6,21.1,Mann–Whitney,0.26134365911880375,
