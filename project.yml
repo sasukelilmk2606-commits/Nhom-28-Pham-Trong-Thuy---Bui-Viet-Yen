@@ -1,11 +1,10 @@
-# Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
-title: "[ĐIỀN M1: tên đề tài]"
-milestone: M1            # mốc đang làm: M1, M2, M3, M4
-members:                 # mỗi thành viên một mục; thêm hoặc xoá cho đúng sĩ số
+title: "Kiểm định Chi-Square để phân tích mối liên quan giữa thói quen ăn sáng và rối loạn tiêu hóa chức năng ở sinh viên"
+milestone: M4
+members:
   - id: TV1
     github: ""
   - id: TV2
     github: ""
-chapters: []             # chương giáo trình liên quan, ví dụ [3]
-data_type: ""            # synthetic | open | restricted
-sharing: private         # private | public
+chapters: []
+data_type: open
+sharing: public

@@ -9,3 +9,8 @@ __pycache__/
 data/raw/*
 !data/raw/.gitkeep
 export/
+
+data/processed/*
+!data/processed/.gitkeep
+reports/tables/t00_excluded_records.csv
+.n28-*/
