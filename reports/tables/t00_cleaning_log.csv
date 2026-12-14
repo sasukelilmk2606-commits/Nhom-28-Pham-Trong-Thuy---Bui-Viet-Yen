@@ -1,0 +1,9 @@
+step,finding,action,records_affected,rows_after,cols_after
+1. Cột không tên,"8 cột không có tên biến; mỗi cột có 10–125/400 ô chứa số rời rạc, không rõ ý nghĩa",Bỏ cột; không dùng trong phân tích,0,400,83
+2a. Khoảng trắng trong mã,1 mã có khoảng trắng thừa,Bỏ khoảng trắng đầu/cuối,1,400,83
+2b. Mã trùng,"Một mã xuất hiện 2 lần; chiều cao, cân nặng, ăn sáng khác nhau; không xác minh được là 2 người","Giữ cả hai như bài gốc, gắn hậu tố cho bản ghi thứ hai; độ nhạy: bỏ cả hai",2,400,83
+3. Ô trống,PHQ1 trống ở 1 bản ghi; lý do thiếu không rõ; tổng PHQ-9 = 0 và 8 câu còn lại = 0,Điền giá trị duy nhất khớp với tổng (0); MDD không đổi,1,400,83
+4. Cột trùng,['3OverlapGERD_FD_IBS'] giống hệt OverlapGERD_FD_IBS,Bỏ cột trùng,0,400,82
+5. Nhất quán,BMI = cân nặng / chiều cao²; tổng GAD-7; tổng PHQ-9; GAD = GAD-7 ≥ 10; MDD = PHQ-9 ≥ 10; FGID = FD hoặc IBS,Kiểm tra từng dòng,0,400,82
+6. Chọn biến,Giữ 25 biến phân tích; câu hỏi triệu chứng và cột chẩn đoán phụ tạo ra Y nên không dùng làm biến giải thích,Lưu tran2023_full400.csv,0,400,25
+7. Giá trị vượt xa,Tuổi > 22: 1; BMI > Q3 + 3×IQR = 36.85: 2. Không có bằng chứng lỗi nhập,Quy tắc phân tích của N28: loại khỏi mẫu chính; mẫu đủ 400 là phân tích độ nhạy,3,397,25
