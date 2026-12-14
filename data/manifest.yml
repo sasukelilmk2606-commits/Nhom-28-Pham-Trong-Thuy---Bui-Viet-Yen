@@ -1,7 +1,20 @@
-datasets: []
-# Ví dụ một mục:
-# - file: data/processed/ten_tep.csv
-#   source: "nơi lấy"
-#   license: "CC BY 4.0"
-#   redistributable: false
-#   synthetic: false
+datasets:
+  - file: data/raw/pone.0289123.s002.xlsx
+    source: "Tran TTT, Luu MN, Tran LL, Nguyen D, Quach DT, Hiyama T (2023). PLOS ONE 18(7): e0289123. https://doi.org/10.1371/journal.pone.0289123 – Supporting information, S1 Data"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+    retrieval: "Tải tệp S1 Data ở mục Supporting information của bài báo (PMC10368230), lưu đúng tên vào data/raw/"
+    note: "Dữ liệu thô không đưa vào Git; 400 bản ghi x 91 cột."
+  - file: data/processed/tran2023_full400.csv
+    source: "Tạo từ data/raw/pone.0289123.s002.xlsx bằng notebooks/01_cleaning.ipynb (bỏ 8 cột không tên và 1 cột trùng, chuẩn hóa mã, gắn hậu tố cho bản ghi trùng mã, đối chiếu một mục PHQ-9 bị thiếu, giữ 25 biến)"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+    note: "400 bản ghi x 25 cột; dùng cho phân tích độ nhạy đủ dữ liệu nguồn."
+  - file: data/processed/tran2023_clean.csv
+    source: "Tạo từ data/processed/tran2023_full400.csv bằng notebooks/01_cleaning.ipynb, áp dụng quy tắc phân tích của N28 (loại Age > 22 và BMI > 36.85)"
+    license: "CC BY 4.0"
+    redistributable: true
+    synthetic: false
+    note: "397 bản ghi x 25 cột; mẫu phân tích chính. Nhật ký theo từng bản ghi được tạo tại máy chạy. Chỉ lưu kết quả tổng hợp trong Git."
