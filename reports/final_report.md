@@ -135,6 +135,18 @@ Trong 397 sinh viên y năm nhất, 41 người có FGID. Tỷ lệ quan sát l�
 
 Tran và cộng sự báo cáo đã có đồng thuận bằng văn bản và phê duyệt đạo đức số 227/DHYD-HDDD. N28 chỉ phân tích lại tệp bổ sung công khai [1, 3]. Các tệp làm sạch, notebook, nhật ký xử lý và bảng thống kê đi kèm là căn cứ kiểm tra số liệu.
 
+## Bằng chứng bổ sung cho C04 và C05
+
+### C04
+
+- Logistic đa biến, dòng MDD: OR hiệu chỉnh 5,63 (KTC 95% 2,18–14,53). [Bảng logistic](tables/t07_logistic_main.csv)
+- Sàng lọc đơn biến, dòng MDD: p Holm khoảng 0,000119. [Bảng sàng lọc và hiệu chỉnh Holm](tables/t06_screening.csv)
+
+### C05
+
+- Logistic đa biến, dòng Sleep_timing: OR hiệu chỉnh 2,40 (KTC 95% 1,08–5,30), p = 0,031. [Bảng logistic](tables/t07_logistic_main.csv)
+- Sàng lọc đơn biến, dòng Sleep_timing: p Holm khoảng 0,086. Kết quả này mang tính thăm dò. [Bảng sàng lọc và hiệu chỉnh Holm](tables/t06_screening.csv)
+
 ## Tài liệu tham khảo
 
 1. Tran TTT, Luu MN, Tran LL, Nguyen D, Quach DT, Hiyama T. Association of mental health conditions and functional gastrointestinal disorders among Vietnamese new-entry medical students. PLOS ONE. 2023. https://doi.org/10.1371/journal.pone.0289123
