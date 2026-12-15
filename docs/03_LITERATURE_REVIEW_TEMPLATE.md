@@ -11,11 +11,16 @@
 
 **Chiến lược tìm kiếm** (từ khoá, toán tử Boolean, cơ sở dữ liệu, ngày tìm)
 
-Tổng quan có trọng tâm về breakfast skipping, functional dyspepsia, irritable bowel syndrome, FGID và university students. Ưu tiên bài gốc của dữ liệu, các nghiên cứu trực tiếp về bữa sáng và nghiên cứu gần bối cảnh sinh viên. Đây là tổng quan tường thuật.
+Tổng quan tường thuật, ưu tiên bài gốc cung cấp dữ liệu và các nghiên cứu liên quan đến giờ ăn ở sinh viên. Lần rà nguồn ngày 15/12/2026 đối chiếu PubMed, PubMed Central và trang nhà xuất bản PLOS ONE bằng tên bài và DOI. Dùng các cụm dưới đây để tìm lại tài liệu cùng chủ đề.
+
+- `("breakfast skipping" OR "breakfast frequency") AND ("functional dyspepsia" OR "irritable bowel syndrome" OR FGID) AND ("university students" OR "medical students")`
+- `("meal timing" OR "meal frequency") AND ("functional dyspepsia" OR "functional gastrointestinal disorders")`
+
+Những truy vấn này mô tả phạm vi tìm tài liệu, không phải nhật ký của một tổng quan hệ thống.
 
 **Công cụ AI đã dùng** (công cụ, mục đích; ghi vào prompts/)
 
-Xem hồ sơ khai báo do nhóm hoàn tất riêng.
+Xem [khai báo sử dụng AI](AI_USAGE_DECLARATION.md) và [nhật ký prompt](../prompts/PROMPT_LOG.md).
 
 **Cách kiểm chứng trích dẫn** (đối chiếu thủ công tác giả, năm, DOI, số liệu gốc)
 
@@ -25,12 +30,12 @@ Xem hồ sơ khai báo do nhóm hoàn tất riêng.
 
 **Ma trận bằng chứng** (bảng: Tác giả/Năm, Thiết kế, Cỡ mẫu, Phương pháp, Kết quả chính, Hạn chế, DOI)
 
-| Nghiên cứu | Thiết kế và kết cục | Kết quả liên quan | Giới hạn khi áp dụng |
-|---|---|---|---|
-| [Tran và cs., 2023](https://doi.org/10.1371/journal.pone.0289123) | Cắt ngang, 400 sinh viên y, FD hoặc IBS theo Rome IV | 41/400 có FGID. Có số liệu ăn sáng, chưa báo OR hiệu chỉnh riêng cho ăn sáng | Cùng dữ liệu của N28, một trường |
-| [Yamamoto và cs., 2022](https://doi.org/10.5056/jnm21146) | Cắt ngang, 8.923 sinh viên Nhật, FD theo Rome III | Bỏ bữa sáng có OR hiệu chỉnh 1,60 (KTC 95% 1,10–2,32) | Cách đo phơi nhiễm và kết cục khác N28 |
-| [Roy và cs., 2024](https://doi.org/10.1371/journal.pone.0315687) | Cắt ngang, sinh viên Bangladesh, FGID | Giờ ăn và yếu tố tâm lý được khảo sát | Không đo cùng đối sánh ăn sáng như N28 |
-| [Ostadsharif và cs., 2026](https://doi.org/10.1186/s41043-025-01223-4) | Tổng quan hệ thống và phân tích gộp về chế độ ăn và FD | Tần suất bữa ăn cao hơn có OR gộp 0,52 (0,32–0,86), từ hai nghiên cứu | Phơi nhiễm là tần suất các bữa ăn nói chung |
+| Nghiên cứu và DOI | Thiết kế, kết cục | Cỡ mẫu | Phương pháp | Kết quả liên quan | Giới hạn khi đối chiếu |
+|---|---|---:|---|---|---|
+| [Tran và cs., 2023](https://doi.org/10.1371/journal.pone.0289123) | Cắt ngang, FGID gồm FD hoặc IBS theo Rome IV | 400 sinh viên y năm nhất | Chi-square và hồi quy logistic đa biến | 41/400 có FGID. Có bảng tần suất ăn sáng, chưa báo OR hiệu chỉnh riêng cho ăn sáng. | Cùng nguồn dữ liệu với Nhóm 28, khảo sát tại một trường. |
+| [Yamamoto và cs., 2022](https://doi.org/10.5056/jnm21146) | Cắt ngang, FD theo Rome III | 8.923 sinh viên Nhật Bản | Hồi quy logistic đa biến | Bỏ bữa sáng có OR hiệu chỉnh 1,60 (KTC 95% 1,10–2,32) đối với FD. | Phân nhóm theo bỏ bữa. Kết cục chỉ gồm FD. |
+| [Roy và cs., 2024](https://doi.org/10.1371/journal.pone.0315687) | Cắt ngang, FGID theo bảng hỏi Rome IV | 1.019 sinh viên Bangladesh | Chi-square Pearson và hồi quy logistic nhị phân | Thường xuyên ăn muộn có OR hiệu chỉnh 1,87 (KTC 95% 1,06–3,30). | Đo việc ăn muộn nói chung, không cùng cách phân nhóm bữa sáng. |
+| [Ostadsharif và cs., 2026](https://doi.org/10.1186/s41043-025-01223-4) | Tổng quan hệ thống và phân tích gộp nghiên cứu quan sát về chế độ ăn và FD | 11 nghiên cứu, 21.220 người | Phân tích gộp OR | Tần suất bữa ăn cao hơn có OR gộp 0,52 (KTC 95% 0,32–0,86). Ước lượng này dựa trên hai nghiên cứu. | Xét số bữa ăn nói chung và kết cục FD. |
 
 **Khoảng trống** (điều y văn chưa trả lời)
 
