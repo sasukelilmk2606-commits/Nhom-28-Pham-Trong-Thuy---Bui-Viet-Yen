@@ -2,7 +2,7 @@
 C01,"Tỷ lệ có FGID tại thời điểm khảo sát ở 397 sinh viên y năm nhất là 10,3%",reports/tables/t02_prevalence.csv#FGID-n397,"10,3% (KTC 95% 7,7–13,7); n = 400: 10,25% (7,6–13,6)",,TV1,TV2
 C02,"Tỷ lệ FGID ở nhóm không ăn sáng hằng ngày (12,5%) và hằng ngày (8,6%) chưa khác biệt có ý nghĩa thống kê",reports/tables/t04_chisquare_2x2.csv#n397,"Chênh 3,9 điểm % (KTC 95% −2,1 đến 10,4); OR thô 1,52 (0,79–2,91); χ²(1) = 1,611",0.204,TV1,TV2
 C03,"Sau hiệu chỉnh 6 biến, dữ liệu chưa cho thấy bằng chứng rõ ràng về liên quan giữa ăn sáng không hằng ngày và FGID; KTC rộng nên không loại trừ một liên quan yếu",reports/tables/t07_logistic_main.csv#BF,"OR hiệu chỉnh 1,09 (KTC 95% 0,52–2,25)",0.825,TV1,TV2
-C04,Trầm cảm (PHQ-9 >= 10) liên quan với FGID sau hiệu chỉnh và sau hiệu chỉnh Holm ở bước sàng lọc,reports/final_report.md#c04,"OR hiệu chỉnh 5,63 (KTC 95% 2,18–14,53)",<0.001,TV1,TV2
-C05,"Ngủ sau nửa đêm liên quan với FGID (kết quả khám phá; p Holm ở sàng lọc 0,086)",reports/final_report.md#c05,"OR hiệu chỉnh 2,40 (KTC 95% 1,08–5,30)",0.031,TV1,TV2
+C04,Điểm PHQ-9 ≥ 10 liên quan với FGID trong hồi quy đa biến và ở bước sàng lọc sau hiệu chỉnh Holm,reports/final_report.md#c04,"OR hiệu chỉnh 5,63 (KTC 95% 2,18–14,53)",<0.001,TV1,TV2
+C05,"Ngủ sau nửa đêm liên quan với FGID trong hồi quy đa biến. Kết quả mang tính thăm dò vì p Holm ở bước sàng lọc là 0,086.",reports/final_report.md#c05,"OR hiệu chỉnh 2,40 (KTC 95% 1,08–5,30)",0.031,TV1,TV2
 C06,"OR của ăn sáng với FGID nằm trong khoảng 0,97–1,15 qua 4 phân tích độ nhạy (bỏ hai bản ghi bị lặp, Firth, bộ biến theo y văn, bỏ 5 điểm ảnh hưởng); mọi KTC 95% cắt qua 1",reports/tables/t09_sensitivity.csv#rows-3-6,"OR 0,97–1,15",,TV2,TV1
 C07,Kết quả chính không đổi khi giữ đủ 400 bản ghi (không áp dụng quy tắc loại 3 bản ghi),reports/final_report.md#43-kiểm-tra-và-so-sánh-hai-cách-ước-lượng,"Chi-square p = 0,200; OR hiệu chỉnh 1,08 (KTC 95% 0,52–2,24)",0.833,TV2,TV1
