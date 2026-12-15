@@ -1,5 +1,5 @@
 ﻿file,column,description,type,unit,valid_range
-data/processed/tran2023_clean.csv,STT,"Mã phiếu của bài gốc (tiền tố A hoặc B). Quan sát: A001–A419 và A450–A459 (không liên tục), B01–B04; A042b là mã nhóm đặt cho bản ghi A042 thứ hai; đã bỏ khoảng trắng thừa (""A457 "").",string,—,"chuỗi không rỗng, duy nhất"
+data/processed/tran2023_clean.csv,STT,"Mã bản ghi của nguồn, chỉ lưu trong dữ liệu tạo cục bộ. Bỏ khoảng trắng thừa và gắn hậu tố b cho bản ghi lặp.",string,—,"chuỗi không rỗng, duy nhất"
 data/processed/tran2023_clean.csv,Age,Tuổi. Tiêu chí của bài gốc: ≥ 18. Quy tắc phân tích của N28: loại > 22 khỏi mẫu chính. Quan sát (n = 397): 19–22.,integer,năm,>= 18
 data/processed/tran2023_clean.csv,Gender,Giới.,nominal,—,0 = nam; 1 = nữ
 data/processed/tran2023_clean.csv,Height,Chiều cao tự báo cáo. Quan sát (n = 397): 148–186.,integer,cm,140-200 (khoảng kiểm tra nhập liệu)
@@ -17,14 +17,14 @@ data/processed/tran2023_clean.csv,Totalsleeptime,Số giờ ngủ mỗi ngày (s
 data/processed/tran2023_clean.csv,Sleep_timing,Ngủ sau nửa đêm.,nominal,—,0 = không; 1 = có
 data/processed/tran2023_clean.csv,Sleepquality,Chất lượng giấc ngủ tự đánh giá.,nominal,—,0 = kém; 1 = tốt
 data/processed/tran2023_clean.csv,totalGAD7,Tổng điểm lo âu GAD-7. Quan sát (n = 397): 0–18.,integer,điểm,0-21
-data/processed/tran2023_clean.csv,totalPHQ9,Tổng điểm trầm cảm PHQ-9 (PHQ1 của A095 được điền 0 cho khớp tổng). Quan sát (n = 397): 0–26.,integer,điểm,0-27
+data/processed/tran2023_clean.csv,totalPHQ9,Tổng điểm trầm cảm PHQ-9 (một mục PHQ1 được đối chiếu và điền theo tổng điểm). Quan sát (n = 397): 0–26.,integer,điểm,0-27
 data/processed/tran2023_clean.csv,GAD,Lo âu lan tỏa: totalGAD7 >= 10.,nominal,—,0/1
 data/processed/tran2023_clean.csv,MDD,Trầm cảm điển hình: totalPHQ9 >= 10.,nominal,—,0/1
 data/processed/tran2023_clean.csv,GERD,Trào ngược dạ dày – thực quản theo bài gốc (không thuộc FGID).,nominal,—,0/1
 data/processed/tran2023_clean.csv,FD,Khó tiêu chức năng theo Rome IV.,nominal,—,0/1
 data/processed/tran2023_clean.csv,IBS,Hội chứng ruột kích thích theo Rome IV.,nominal,—,0/1
 data/processed/tran2023_clean.csv,FGID,Kết cục: có FD hoặc IBS tại thời điểm khảo sát.,nominal,—,0/1
-data/processed/tran2023_full400.csv,STT,"Mã phiếu của bài gốc (tiền tố A hoặc B). Quan sát: A001–A419 và A450–A459 (không liên tục), B01–B04; A042b là mã nhóm đặt cho bản ghi A042 thứ hai; đã bỏ khoảng trắng thừa (""A457 "").",string,—,"chuỗi không rỗng, duy nhất"
+data/processed/tran2023_full400.csv,STT,"Mã bản ghi của nguồn, chỉ lưu trong dữ liệu tạo cục bộ. Bỏ khoảng trắng thừa và gắn hậu tố b cho bản ghi lặp.",string,—,"chuỗi không rỗng, duy nhất"
 data/processed/tran2023_full400.csv,Age,Tuổi. Tiêu chí của bài gốc: ≥ 18. Quy tắc phân tích của N28: loại > 22 khỏi mẫu chính. Quan sát (n = 400): 19–30.,integer,năm,>= 18
 data/processed/tran2023_full400.csv,Gender,Giới.,nominal,—,0 = nam; 1 = nữ
 data/processed/tran2023_full400.csv,Height,Chiều cao tự báo cáo. Quan sát (n = 400): 148–186.,integer,cm,140-200 (khoảng kiểm tra nhập liệu)
@@ -42,7 +42,7 @@ data/processed/tran2023_full400.csv,Totalsleeptime,Số giờ ngủ mỗi ngày 
 data/processed/tran2023_full400.csv,Sleep_timing,Ngủ sau nửa đêm.,nominal,—,0 = không; 1 = có
 data/processed/tran2023_full400.csv,Sleepquality,Chất lượng giấc ngủ tự đánh giá.,nominal,—,0 = kém; 1 = tốt
 data/processed/tran2023_full400.csv,totalGAD7,Tổng điểm lo âu GAD-7. Quan sát (n = 400): 0–18.,integer,điểm,0-21
-data/processed/tran2023_full400.csv,totalPHQ9,Tổng điểm trầm cảm PHQ-9 (PHQ1 của A095 được điền 0 cho khớp tổng). Quan sát (n = 400): 0–26.,integer,điểm,0-27
+data/processed/tran2023_full400.csv,totalPHQ9,Tổng điểm trầm cảm PHQ-9 (một mục PHQ1 được đối chiếu và điền theo tổng điểm). Quan sát (n = 400): 0–26.,integer,điểm,0-27
 data/processed/tran2023_full400.csv,GAD,Lo âu lan tỏa: totalGAD7 >= 10.,nominal,—,0/1
 data/processed/tran2023_full400.csv,MDD,Trầm cảm điển hình: totalPHQ9 >= 10.,nominal,—,0/1
 data/processed/tran2023_full400.csv,GERD,Trào ngược dạ dày – thực quản theo bài gốc (không thuộc FGID).,nominal,—,0/1
