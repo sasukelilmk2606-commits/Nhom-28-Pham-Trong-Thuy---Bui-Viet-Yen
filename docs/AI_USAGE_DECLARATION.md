@@ -1,11 +1,10 @@
 # Khai báo sử dụng AI
 
-> Ví dụ đã điền: [AI_USAGE_DECLARATION.md](https://github.com/fossbk-spec/bsds-project-template/blob/example/docs/AI_USAGE_DECLARATION.md)
-
-Nếu không dùng, thay toàn bộ bảng bằng câu: "Không sử dụng công cụ AI tạo sinh khi thực hiện bài nộp này."
-
 | Công cụ và phiên bản | Ngày | Mục đích | Phần bị ảnh hưởng | Cách kiểm chứng | Sai sót đã phát hiện |
 |---|---|---|---|---|---|
-| [ĐIỀN M1: công cụ] | [ĐIỀN M1: ngày] | [ĐIỀN M1: mục đích] | [ĐIỀN M1: phần] | [ĐIỀN M1: kiểm chứng] | [ĐIỀN M1: sai sót] |
+| Codex (OpenAI), phiên bản không ghi nhận | 03/11–13/12/2026 | Tìm bài báo về thói quen ăn sáng và rối loạn tiêu hóa ở sinh viên. Tìm dữ liệu công khai đi kèm bài gốc. | Tổng quan, tài liệu tham khảo và phần nguồn dữ liệu. | Mở bài gốc và tệp bổ sung để kiểm tra đối tượng, cách đo biến và nguồn dữ liệu. Nhóm dùng S1 Data của Tran và cộng sự làm dữ liệu phân tích. | Cần phân biệt bài đọc được toàn văn với bài có công khai dữ liệu từng người. |
+| Codex (OpenAI), phiên bản không ghi nhận | 07–13/12/2026 | So sánh nghiên cứu của Tran và Yamamoto. Tìm hiểu vai trò của Chi-square, logistic thông thường và logistic Firth. | Phương pháp và thảo luận. | Đối chiếu định nghĩa kết cục trong hai bài. So sánh OR và khoảng tin cậy 95% của logistic thông thường và Firth trên cùng mẫu và cùng bộ biến. | Yamamoto nghiên cứu khó tiêu chức năng (FD), còn Nhóm 28 dùng kết cục FGID gồm FD hoặc IBS. Hai nghiên cứu cũng phân nhóm ăn sáng khác nhau. |
+| Codex (OpenAI), phiên bản không ghi nhận | 12/12/2026 | Rà soát việc xử lý dữ liệu, các bảng kết quả và cách diễn giải. | Tiền xử lý, kết quả Chi-square và hồi quy. | Đối chiếu 400 bản ghi nguồn với 397 bản ghi trong mẫu chính. Kiểm tra bảng chéo, p-value, OR và khoảng tin cậy với các bảng xuất từ notebook. | Cần phân biệt tỷ lệ quan sát trong mẫu với kết luận từ kiểm định. Với dữ liệu cắt ngang, dùng cách diễn đạt «mối liên quan» và tránh nói ăn sáng «gây ra» FGID. |
+| Codex (OpenAI), phiên bản không ghi nhận | 12–13/12/2026 | Rút gọn slide để trình bày trong thời gian báo cáo. | Bố cục slide và phần kết luận. | So sánh với báo cáo cuối, kiểm tra slide vẫn trình bày được nguồn dữ liệu, bảng chéo, Chi-square, kết quả hồi quy và giới hạn nghiên cứu. | Phần xử lý dữ liệu chiếm nhiều slide. Có thể đưa các bước chi tiết vào phần nói và giữ trên slide các quyết định làm thay đổi mẫu phân tích. |
 
-Chúng tôi chịu trách nhiệm hoàn toàn về bài nộp. Không đưa dữ liệu nhận diện được hoặc dữ liệu hạn chế truy cập vào công cụ AI.
+Nhóm 28 chịu trách nhiệm về nội dung bài nộp và cách diễn giải kết quả.
