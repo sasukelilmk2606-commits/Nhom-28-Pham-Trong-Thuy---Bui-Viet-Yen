@@ -4,11 +4,11 @@ Nhóm 28, học phần ET3168.
 
 ## 1. Mục tiêu dự án
 
-So sánh tỷ lệ có rối loạn tiêu hóa chức năng (FGID) ở sinh viên y năm nhất ăn sáng hằng ngày và không hằng ngày. Báo cáo chênh lệch tỷ lệ, OR thô và OR hiệu chỉnh cùng khoảng tin cậy 95%. Phân tích hướng tới suy luận thống kê trong mẫu quan sát.
+Nhóm so sánh tỷ lệ rối loạn tiêu hóa chức năng (FGID) ở hai nhóm sinh viên y năm nhất theo tần suất ăn sáng. Kết quả gồm chênh lệch tỷ lệ, OR thô và OR hiệu chỉnh, kèm khoảng tin cậy 95%.
 
 ## 2. Mô tả dữ liệu
 
-Nguồn là [S1 Data của Tran và cộng sự](https://doi.org/10.1371/journal.pone.0289123.s002), khảo sát cắt ngang tại TP.HCM tháng 2/2022, công bố năm 2023 trên PLOS ONE. Có 400 bản ghi nguồn và 397 bản ghi trong mẫu phân tích chính. Tệp cá thể được tải hoặc sinh tại máy chạy. Kho lưu mã, từ điển dữ liệu, manifest và kết quả tổng hợp. Xem [kiểm toán dữ liệu](docs/02_DATA_AUDIT_TEMPLATE.md).
+Nguồn là [S1 Data của Tran và cộng sự](https://doi.org/10.1371/journal.pone.0289123.s002), khảo sát cắt ngang tại TP.HCM tháng 2/2022, công bố năm 2023 trên PLOS ONE. Bộ nguồn có 400 bản ghi. Phân tích chính dùng 397 bản ghi. Dữ liệu từng sinh viên chỉ được lưu trên máy chạy phân tích. Xem [nhật ký kiểm tra dữ liệu](docs/02_DATA_AUDIT_TEMPLATE.md).
 
 ## 3. Quy trình làm việc
 
@@ -33,4 +33,4 @@ python run.py check M4
 
 ## 5. Giới hạn
 
-Dữ liệu cắt ngang từ một trường, thời điểm đo phơi nhiễm và kết cục không tách được. Phơi nhiễm tự khai theo ba mức. Có 41 ca FGID và bảy hệ số dốc trong mô hình chính, dẫn đến ước lượng kém chính xác. Kết quả không đủ để kết luận quan hệ nhân quả hoặc để triển khai công cụ dự báo.
+Khảo sát tại một trường đo thói quen ăn sáng và FGID cùng thời điểm nên chưa xác định được yếu tố nào xảy ra trước. Sinh viên tự khai tần suất ăn sáng theo ba mức. Mô hình chính ước lượng bảy hệ số từ 41 trường hợp FGID, vì vậy cần đọc các OR cùng khoảng tin cậy. Mục đích của mô hình là đánh giá mối liên quan trong dữ liệu khảo sát.
