@@ -14,13 +14,11 @@ Trong mẫu chính, 41/397 sinh viên có FGID (10,3%). Tỷ lệ là 12,5% (22/
 
 Rối loạn tiêu hóa chức năng trong nghiên cứu này gồm khó tiêu chức năng (FD) và hội chứng ruột kích thích (IBS). Tran và cộng sự ghi nhận 41 trong 400 sinh viên y năm nhất đáp ứng tiêu chí FGID. Bài báo tập trung vào sức khỏe tâm thần và đã trình bày tần suất ăn sáng ở bảng mô tả, nhưng không báo cáo OR hiệu chỉnh riêng cho biến này trong mô hình FGID [1].
 
-Yamamoto và cộng sự nghiên cứu 8.923 sinh viên tại Nhật Bản và ghi nhận OR hiệu chỉnh 1,60 (KTC 95% 1,10–2,32) giữa bỏ bữa sáng và FD theo Rome III [2]. Điểm còn bỏ ngỏ trên dữ liệu Tran là khi phân nhóm hằng ngày và không hằng ngày, mức chênh lệch FGID là bao nhiêu và ước lượng thay đổi thế nào sau hiệu chỉnh.
+Yamamoto và cộng sự nghiên cứu 8.923 sinh viên tại Nhật Bản và ghi nhận OR hiệu chỉnh 1,60 (KTC 95% 1,10–2,32) giữa bỏ bữa sáng và FD theo Rome III [2]. Từ dữ liệu của Tran và cộng sự, nhóm tính chênh lệch tỷ lệ FGID giữa hai nhóm ăn sáng và xem OR thay đổi bao nhiêu sau khi hiệu chỉnh.
 
 ## 2. Mục tiêu và giả thuyết
 
 Mục tiêu chính là ước lượng tỷ lệ FGID trong từng nhóm ăn sáng và kiểm định sự độc lập giữa hai biến ở mức ý nghĩa 0,05. Mục tiêu bổ sung là ước lượng OR thô, OR hiệu chỉnh và độ ổn định của kết quả khi thay đổi cách xử lý dữ liệu hoặc phương pháp ước lượng. H₀ là tần suất ăn sáng và FGID độc lập trong quần thể nghiên cứu. Hₐ là hai biến có liên quan.
-
-
 
 ## 3. Đối tượng và phương pháp
 
@@ -48,8 +46,6 @@ Mẫu chính gồm 397 bản ghi. Một trường hợp tuổi trên 22 và hai 
 Tỷ lệ và KTC 95% được tính theo Wilson. Nhóm dùng Pearson Chi-square không hiệu chỉnh cho bảng 2 × 2, kiểm tra tính độc lập ở cấp bản ghi và tần số kỳ vọng, đồng thời tính thống kê Yates và Fisher để đối chiếu. Nhóm báo cáo chênh lệch tỷ lệ với KTC Newcombe, OR thô và hệ số Phi. Bảng ba mức và kiểm định xu hướng Cochran–Armitage là phân tích bổ sung.
 
 Hồi quy logistic đa biến luôn giữ biến ăn sáng. Các biến ứng viên được xem xét theo tài liệu và đưa vào mô hình theo ngưỡng p thô < 0,20 ở bước sàng lọc. Hiệu chỉnh Holm được trình bày riêng cho bước thăm dò. Nhóm dùng VIF, kiểm định Hosmer–Lemeshow và khoảng cách Cook để rà mô hình, sau đó đối chiếu logistic Firth trên cùng cấu hình. Phân tích dùng các notebook Python đi kèm để ước lượng mối liên quan.
-
-
 
 ## 4. Kết quả
 
@@ -81,11 +77,7 @@ Tần số kỳ vọng nhỏ nhất là 18,18. Pearson Chi-square cho χ²(1) = 
 |GAD-7 ≥ 10|1,09|0,33–3,56|0,889|
 |PHQ-9 ≥ 10|5,63|2,18–14,53|< 0,001|
 
-OR hiệu chỉnh của biến ăn sáng gần 1 và KTC còn rộng. PHQ-9 ≥ 10 có OR lớn nhất trong các biến đã đưa vào mô hình. Ngủ sau nửa đêm có p = 0,031 trong mô hình và p Holm = 0,086 ở bước thăm dò đơn biến. Hai p-value trả lời các câu hỏi khác nhau. Kết quả về giờ ngủ được diễn giải thận trọng.
-
-
-
-## 4. Kết quả (tiếp)
+Sau hiệu chỉnh, OR của biến ăn sáng gần 1 và khoảng tin cậy còn rộng. Trong mô hình này, nhóm có PHQ-9 ≥ 10 có OR cao nhất. Với giờ ngủ sau nửa đêm, p = 0,031 trong hồi quy đa biến và p sau hiệu chỉnh Holm = 0,086 ở bước sàng lọc đơn biến. Nhóm xem kết quả về giờ ngủ là thăm dò.
 
 ### 4.3. Kiểm tra và so sánh hai cách ước lượng
 
@@ -115,10 +107,6 @@ Tỷ lệ FGID trong mẫu quan sát cao hơn 3,9 điểm phần trăm ở nhóm
 
 N28 dùng cùng nguồn dữ liệu với Tran và cộng sự. Hai phân tích cho ước lượng gần nhau với PHQ-9 ≥ 10 và giờ ngủ sau nửa đêm, nên đây là sự nhất quán trên cùng nguồn, chưa phải kiểm chứng độc lập [1]. Phân tích N28 bổ sung định lượng chênh lệch tỷ lệ và OR hiệu chỉnh riêng cho ăn sáng.
 
-
-
-## 5. Thảo luận (tiếp)
-
 Yamamoto và cộng sự đo bỏ bữa sáng và dùng FD theo Rome III. N28 đo ăn sáng không hằng ngày và dùng FGID gồm FD hoặc IBS theo Rome IV. Sự khác nhau về quần thể, thang đo, kết cục và độ chính xác hạn chế so sánh trực tiếp [2]. Tổng quan của Ostadsharif và cộng sự ghi nhận OR gộp 0,52 (KTC 95% 0,32–0,86) cho tần suất bữa ăn cao hơn và FD, dựa trên hai nghiên cứu trong phân tích này. Kết quả đó đặt bữa ăn trong bối cảnh chế độ ăn chung và chưa trả lời riêng câu hỏi ăn sáng của N28 [4].
 
 ### 5.3. Hạn chế và khả năng diễn giải
@@ -135,7 +123,7 @@ Trong 397 sinh viên y năm nhất, 41 người có FGID. Tỷ lệ quan sát l�
 
 Tran và cộng sự báo cáo đã có đồng thuận bằng văn bản và phê duyệt đạo đức số 227/DHYD-HDDD. N28 chỉ phân tích lại tệp bổ sung công khai [1, 3]. Các tệp làm sạch, notebook, nhật ký xử lý và bảng thống kê đi kèm là căn cứ kiểm tra số liệu.
 
-## Bằng chứng bổ sung cho C04 và C05
+## Bảng nguồn cho C04 và C05
 
 ### C04
 
@@ -145,7 +133,7 @@ Tran và cộng sự báo cáo đã có đồng thuận bằng văn bản và ph
 ### C05
 
 - Logistic đa biến, dòng Sleep_timing: OR hiệu chỉnh 2,40 (KTC 95% 1,08–5,30), p = 0,031. [Bảng logistic](tables/t07_logistic_main.csv)
-- Sàng lọc đơn biến, dòng Sleep_timing: p Holm khoảng 0,086. Kết quả này mang tính thăm dò. [Bảng sàng lọc và hiệu chỉnh Holm](tables/t06_screening.csv)
+- Sàng lọc đơn biến, dòng Sleep_timing: p Holm khoảng 0,086. Nhóm xem đây là kết quả thăm dò. [Bảng sàng lọc và hiệu chỉnh Holm](tables/t06_screening.csv)
 
 ## Tài liệu tham khảo
 
